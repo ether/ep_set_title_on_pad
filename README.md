@@ -1,3 +1,5 @@
+![Publish Status](https://github.com/ether/ep_set_title_on_pad/workflows/Node.js%20Package/badge.svg) ![Backend Tests Status](https://github.com/ether/ep_set_title_on_pad/workflows/Backend%20tests/badge.svg)
+
 # Derive Pad Title from its First Line for Etherpad
 
 [![Demo](demo.gif)](https://github.com/ether/ep_set_title_on_pad/actions/workflows/test-and-release.yml) 
